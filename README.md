@@ -322,7 +322,6 @@ Cara menambah mode baru: buat fungsi `mode(frame_bgr, params) -> citra`, lalu da
 
 Contoh keluaran yang pernah dihasilkan ada di `hasil/` (hanya di komputer lokal): rekaman kamera dan gambar untuk tiap tugas, misalnya mode Negatif (tugas 1), Grayscale (tugas 2), Mean (tugas 3), panel RGB (tugas 4), dan Biner sebelum morfologi (tugas 5).
 
-Video demo: **_(tempel link Google Drive di sini)_**
 
 ---
 
